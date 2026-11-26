@@ -8,6 +8,7 @@
       "Segoe UI Symbol", "Noto Color Emoji";
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
+    --color-amber-300: oklch(87.9% 0.169 91.605);
     --color-amber-600: oklch(66.6% 0.179 58.318);
     --color-white: #fff;
     --spacing: 0.25rem;
@@ -182,17 +183,50 @@
   .relative {
     position: relative;
   }
+  .top-\[1rem\] {
+    top: 1rem;
+  }
+  .top-\[2rem\] {
+    top: 2rem;
+  }
+  .top-\[3rem\] {
+    top: 3rem;
+  }
+  .top-\[5\] {
+    top: 5;
+  }
+  .top-\[5rem\] {
+    top: 5rem;
+  }
   .top-\[30vh\] {
     top: 30vh;
   }
   .top-\[40vh\] {
     top: 40vh;
   }
+  .top-\[rem\] {
+    top: rem;
+  }
   .right-\[-5\%\] {
     right: -5%;
   }
+  .right-\[2rem\] {
+    right: 2rem;
+  }
+  .right-\[5rem\] {
+    right: 5rem;
+  }
   .left-\[-10\%\] {
     left: -10%;
+  }
+  .left-\[2rem\] {
+    left: 2rem;
+  }
+  .left-\[5rem\] {
+    left: 5rem;
+  }
+  .left-\[rem\] {
+    left: rem;
   }
   .mx-10 {
     margin-inline: calc(var(--spacing) * 10);
@@ -200,8 +234,14 @@
   .mx-20 {
     margin-inline: calc(var(--spacing) * 20);
   }
+  .mx-auto {
+    margin-inline: auto;
+  }
   .mt-6 {
     margin-top: calc(var(--spacing) * 6);
+  }
+  .mt-20 {
+    margin-top: calc(var(--spacing) * 20);
   }
   .flex {
     display: flex;
@@ -218,6 +258,9 @@
   .w-\[45vw\] {
     width: 45vw;
   }
+  .w-\[50\%\] {
+    width: 50%;
+  }
   .w-fit {
     width: fit-content;
   }
@@ -232,6 +275,9 @@
   }
   .flex-col {
     flex-direction: column;
+  }
+  .flex-row {
+    flex-direction: row;
   }
   .items-center {
     align-items: center;
@@ -308,6 +354,9 @@
   .bg-\[\#B7B7B7\] {
     background-color: #B7B7B7;
   }
+  .bg-\[\#F6F6F7\] {
+    background-color: #F6F6F7;
+  }
   .bg-\[\#FFFFFF\] {
     background-color: #FFFFFF;
   }
@@ -347,11 +396,20 @@
   .bg-no-repeat {
     background-repeat: no-repeat;
   }
+  .p-1 {
+    padding: var(--spacing);
+  }
+  .p-1\.5 {
+    padding: calc(var(--spacing) * 1.5);
+  }
   .p-2 {
     padding: calc(var(--spacing) * 2);
   }
   .p-4 {
     padding: calc(var(--spacing) * 4);
+  }
+  .p-6 {
+    padding: calc(var(--spacing) * 6);
   }
   .px-4 {
     padding-inline: calc(var(--spacing) * 4);
@@ -367,6 +425,12 @@
   }
   .py-2 {
     padding-block: calc(var(--spacing) * 2);
+  }
+  .pt-10 {
+    padding-top: calc(var(--spacing) * 10);
+  }
+  .pt-20 {
+    padding-top: calc(var(--spacing) * 20);
   }
   .text-center {
     text-align: center;
@@ -392,6 +456,9 @@
   }
   .text-\[gray\] {
     color: gray;
+  }
+  .text-amber-300 {
+    color: var(--color-amber-300);
   }
   .text-amber-600 {
     color: var(--color-amber-600);
@@ -434,7 +501,13 @@
     -webkit-backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, );
     backdrop-filter: var(--tw-backdrop-blur, ) var(--tw-backdrop-brightness, ) var(--tw-backdrop-contrast, ) var(--tw-backdrop-grayscale, ) var(--tw-backdrop-hue-rotate, ) var(--tw-backdrop-invert, ) var(--tw-backdrop-opacity, ) var(--tw-backdrop-saturate, ) var(--tw-backdrop-sepia, );
   }
+  .active\:bg-amber-600:active {
+    background-color: var(--color-amber-600);
+  }
   @media (width >= 64rem) {
+    .lg\:w-fit {
+      width: fit-content;
+    }
     .lg\:flex-col {
       flex-direction: column;
     }
@@ -449,6 +522,9 @@
     }
     .lg\:justify-center {
       justify-content: center;
+    }
+    .lg\:gap-5 {
+      gap: calc(var(--spacing) * 5);
     }
     .lg\:gap-10 {
       gap: calc(var(--spacing) * 10);
