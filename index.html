@@ -1,155 +1,252 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-      <link href="./public/css/output.css" rel="stylesheet">
-      <!-- <link rel="stylesheet" href="./public/css/style.css"> -->
+    <link href="./public/css/output.css" rel="stylesheet">
 </head>
-<body class="flex flex-col gap-22">
 
-  
+<body>
+    <div class="flex flex-col gap-22 bg-[#FCEEE8]">
+
+
         <!-- navbar -->
-    <header class="flex lg:justify-between bg-amber-600 rounded-full py-2 px-6 fixed left-[2rem] right-[2rem] top-[1rem] z-50">
+        <header
+            class="flex lg:justify-between lg:items-center bg-[white] rounded-full  px-6 fixed left-[2rem] right-[2rem] top-[1rem] z-50">
             <div>
-            <h1 class="font-bold text-2xl">
-                NL9AWHAL
-            </h1>
-        </div>
-        <div class="flex lg:gap-10">
-            <a href="">homme</a>
-            <a href="./public/pages/recherch-association.html">espace victime</a>
-           <a href="./public/pages/victime-list.html">espace association</a>
-        </div>
-        <div>
-            <input type="text" class="w-full bg-[#B7B7B7] rounded  opacity-25 " placeholder="victime,association">
-        </div>
-    
-    </header>
-    <!-- siction1 -->
-     <section class="bg-[url('/public/images/image3.png')] h-[100vh] w-full bg-no-repeat bg-cover bg-fixed  bg-center flex lg:flex-col   gap-10 lg:justify-center text-center blur-sm">
-         
-        <h1 class="font-bold text-4xl text-[black]">Ensemble, brisons le silence. <br>Construisons un avenir sans <br> violence.</h1>
-        <p class="text-[black]">Une plateforme de solidarité qui met en relation les femmes en situation de violence avec <br>les associations qui peuvent les écouter, les accompagner et les soutenir. Parce qu'aucune <br>femme ne devrait affronter cette épreuve seule.</p>
-        <div class="flex lg:flex-row gap-2.5  lg:justify-center">
-            <div class="bg-[white] p-2 rounded-full flex items-center justify-center gap-2"><a href="" >Je cherche de l'aide </a><span><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#000000" viewBox="0 0 256 256"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"></path></svg></span></div>
-            <div class="bg-[white] p-2 rounded-full flex items-center justify-center gap-2"><a href="" >association</a><span><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#000000" viewBox="0 0 256 256"><path d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z"></path></svg></span></div>
-        </div>
-        <div class="flex lg:flex-row gap-6 px-4 py-1.5   lg:items-center lg:justify-center   bg-amber-600 opacity-50 ">
-            <div>
-                <p class="font-bold text-3xl">50 000+</p>
-                <p>association</p>
+                <img src="./public/images/logo.png" alt="" width="100px">
             </div>
-              <div>
-                <p class="font-bold text-3xl">50 000+</p>
-                <p>association</p>
+            <div class="flex lg:gap-10 max-sm:hidden">
+                <a href="./index.html" class="text-[#5D0612]  font-mono font-bold">Homme</a>
+                <a href="./public/pages/recherch-association.html" class="text-[#5D0612] font-mono font-bold">Espace
+                    victime</a>
+                <a href="./public/pages/victime-list.html" class="text-[#5D0612] font-mono font-bold"> Espace
+                    association</a>
             </div>
-              <div>
-                <p class="font-bold text-3xl">50 000+</p>
-                <p>association</p>
-            </div>
-        </div>
-   
-     </section>
-    <!-- section2 -->
-     <section class="flex lg:flex-col gap-3.5 items-center">
-       <div class="flex lg:flex-row gap-12">
-        <div class="space-y-3">
-             <h2 class="text-amber-600">EN TANT QUE FEMME </h2>
-        <h1 class="font-bold text-2xl">la platephorme te propose </h1>
-        <p class="text-[gray]">Que vous ayez besoin d'écoute, de conseils ou d'un accompagnement, <br>
-            notre plateforme vous aide à trouver les associations qui peuvent vous soutenir<br>
-            selon votre situation et vos besoins.
-        </p>
-       <div class="flex gap-6">
-         <div class="flex flex-col gap-4 ">
-            <div class="flex items-center gap-3.5">
-                <span class="bg-amber-600  rounded-full"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#000000" viewBox="0 0 256 256"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path></svg></span>
-                <p>Exprimez votre situation</p>
-            </div>
-               <div class="flex items-center gap-3.5">
-                <span class="bg-amber-600  rounded-full"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#000000" viewBox="0 0 256 256"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path></svg></span>
-                <p>Recherchez une association</p>
-            </div>
-               <div class="flex items-center gap-3.5">
-                <span class="bg-amber-600  rounded-full"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#000000" viewBox="0 0 256 256"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path></svg></span>
-                <p>Lorem, ipsum dolor.</p>
-            </div>
-        </div>
-              <div class="flex flex-col gap-4 ">
-            <div class="flex items-center gap-3.5">
-                <span class="bg-amber-600  rounded-full"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#000000" viewBox="0 0 256 256"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path></svg></span>
-                <p>Exprimez votre situation</p>
-            </div>
-               <div class="flex items-center gap-3.5">
-                <span class="bg-amber-600  rounded-full"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#000000" viewBox="0 0 256 256"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path></svg></span>
-                <p>Demandez un accompagnement</p>
-            </div>
-               <div class="flex items-center gap-3.5">
-                <span class="bg-amber-600  rounded-full"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#000000" viewBox="0 0 256 256"><path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path></svg></span>
-                <p>Lorem, ipsum dolor.</p>
-            </div>
-        </div>
-       </div>
-     
-        </div>
-          <!-- div-image -->
-         
-             <div class="bg-[url('/public/images/image1.png')] h-[50vh] w-[45vw] bg-no-repeat bg-cover  relative shadow-lg z-0" >
-           <img src="./public/images/image2.png" alt="" width="200vw" height="200vh" class="rounded absolute left-[-10%] top-[30vh] rounded-3xl border-8 border-white z-0">
-           <img src="./public/images/image3.png" alt="" width="200vw" height="200vh" class="rounded absolute right-[-5%] top-[40vh] rounded-3xl border-8 border-white z-0">
+            <div class="flex gap-4 items-center">
+                <div>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="#5D0612" viewBox="0 0 256 256">
+                        <path
+                            d="M128,24h0A104,104,0,1,0,232,128,104.12,104.12,0,0,0,128,24Zm87.62,96H175.79C174,83.49,159.94,57.67,148.41,42.4A88.19,88.19,0,0,1,215.63,120ZM96.23,136h63.54c-2.31,41.61-22.23,67.11-31.77,77C118.45,203.1,98.54,177.6,96.23,136Zm0-16C98.54,78.39,118.46,52.89,128,43c9.55,9.93,29.46,35.43,31.77,77Zm11.36-77.6C96.06,57.67,82,83.49,80.21,120H40.37A88.19,88.19,0,0,1,107.59,42.4ZM40.37,136H80.21c1.82,36.51,15.85,62.33,27.38,77.6A88.19,88.19,0,0,1,40.37,136Zm108,77.6c11.53-15.27,25.56-41.09,27.38-77.6h39.84A88.19,88.19,0,0,1,148.41,213.6Z">
+                        </path>
+                    </svg>
+                </div>
+                <div class=" bg-[#FDF7F5] rounded-full border border-[#630915] flex lg:items-center lg:justify-center gap-10 w-fit py-2 px-10 ">
+                    <input type="text" placeholder="victime,association" class="focus:outline-0">
+                    <a href=""><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="#630915"
+                            viewBox="0 0 256 256">
+                            <path
+                                d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z">
+                            </path>
+                        </svg>
+                    </a>
+                </div>
 
-      
-         </div>
-       </div>
-     </section>
-     <!-- section-en-tant-que-association -->
-       <section class="flex flex-col items-center bg-[#FFFFFF] gap-10">
-         <div class="space-y-6 text-center">
-            <p >en tant que association</p>
-            <!-- class="bg-amber-600 text-[black] rounded-full p-2 w-fit text-center" -->
-         <h1 class="font-bold text-2xl">Que vous offre cette plateforme?</h1>
-         <p class="text-[gray]">
-            Rejoignez un réseau d'associations engagées dans la lutte contre les violences <br>
-            faites aux femmes. Notre plateforme vous permet de valoriser vos actions, <br>
-            de découvrir les besoins des femmes et de leur proposer un accompagnement <br>
-            adapté.
-         </p>
-         </div>
-         <div class="flex gap-6 mx-20">
-            <div class="flex flex-col gap-2 bg-[#FFFFFF] p-4 border border-[#F95E4D] justify-center items-center rounded-2xl shadow-2xl">
-                <span class="bg-amber-600 rounded-full p-2 "><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#000000" viewBox="0 0 256 256"><path d="M216,96A88,88,0,1,0,72,163.83V240a8,8,0,0,0,11.58,7.16L128,225l44.43,22.21A8.07,8.07,0,0,0,176,248a8,8,0,0,0,8-8V163.83A87.85,87.85,0,0,0,216,96ZM56,96a72,72,0,1,1,72,72A72.08,72.08,0,0,1,56,96ZM168,227.06l-36.43-18.21a8,8,0,0,0-7.16,0L88,227.06V174.37a87.89,87.89,0,0,0,80,0ZM128,152A56,56,0,1,0,72,96,56.06,56.06,0,0,0,128,152Zm0-96A40,40,0,1,1,88,96,40,40,0,0,1,128,56Z"></path></svg></span>
-                <h2 class="font-bold">Valorisez votre association</h2>
-                <p class="text-[gray]">Créez votre profil, présentez vos missions, <br>
-                    vos services et vos domaines d'intervention.</p>
             </div>
-              <div class="flex flex-col gap-2 bg-[#FFFFFF] p-4 border border-[#F95E4D] justify-center items-center rounded-2xl shadow-2xl">
-                <span class="bg-amber-600 rounded-full p-2 "><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#000000" viewBox="0 0 256 256"><path d="M117.25,157.92a60,60,0,1,0-66.5,0A95.83,95.83,0,0,0,3.53,195.63a8,8,0,1,0,13.4,8.74,80,80,0,0,1,134.14,0,8,8,0,0,0,13.4-8.74A95.83,95.83,0,0,0,117.25,157.92ZM40,108a44,44,0,1,1,44,44A44.05,44.05,0,0,1,40,108Zm210.14,98.7a8,8,0,0,1-11.07-2.33A79.83,79.83,0,0,0,172,168a8,8,0,0,1,0-16,44,44,0,1,0-16.34-84.87,8,8,0,1,1-5.94-14.85,60,60,0,0,1,55.53,105.64,95.83,95.83,0,0,1,47.22,37.71A8,8,0,0,1,250.14,206.7Z"></path></svg></span>
-                <h2 class="font-bold">Découvrez les demandes d'aide</h2>
-                <p  class="text-[gray]">
-                  Accédez aux situations partagées anonymement par <br>
-                  les femmes et identifiez leurs besoins.
+
+
+        </header>
+        <!-- siction1 -->
+        <section
+            class="bg-[url('/public/images/image3.png')] h-[100vh] w-full bg-no-repeat bg-cover bg-fixed  bg-center flex lg:flex-col   gap-10 lg:justify-center text-center blur-sm">
+
+            <h1 class="font-bold text-4xl text-[black]">Ensemble, brisons le silence. <br>Construisons un avenir sans
+                <br> violence.</h1>
+            <p class="text-[black]">Une plateforme de solidarité qui met en relation les femmes en situation de violence
+                avec <br>les associations qui peuvent les écouter, les accompagner et les soutenir. Parce qu'aucune
+                <br>femme ne devrait affronter cette épreuve seule.</p>
+            <div class="flex lg:flex-row gap-2.5  lg:justify-center">
+                <div class="bg-[white] p-2 rounded-full flex items-center justify-center gap-2"><a href="">Je cherche de
+                        l'aide </a><span><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#000000"
+                            viewBox="0 0 256 256">
+                            <path
+                                d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z">
+                            </path>
+                        </svg></span></div>
+                <div class="bg-[white] p-2 rounded-full flex items-center justify-center gap-2"><a
+                        href="">association</a><span><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                            fill="#000000" viewBox="0 0 256 256">
+                            <path
+                                d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z">
+                            </path>
+                        </svg></span></div>
+            </div>
+            <div
+                class="flex lg:flex-row gap-6 px-4 py-1.5   lg:items-center lg:justify-center   bg-amber-600 opacity-50 ">
+                <div>
+                    <p class="font-bold text-3xl">50 000+</p>
+                    <p>association</p>
+                </div>
+                <div>
+                    <p class="font-bold text-3xl">50 000+</p>
+                    <p>association</p>
+                </div>
+                <div>
+                    <p class="font-bold text-3xl">50 000+</p>
+                    <p>association</p>
+                </div>
+            </div>
+
+        </section>
+        <!-- section2 -->
+        <section class="flex lg:flex-col gap-3.5 items-center">
+            <div class="flex lg:flex-row gap-12">
+                <div class="space-y-3">
+                    <h2 class="text-amber-600">EN TANT QUE FEMME </h2>
+                    <h1 class="font-bold text-2xl">la platephorme te propose </h1>
+                    <p class="text-[gray]">Que vous ayez besoin d'écoute, de conseils ou d'un accompagnement, <br>
+                        notre plateforme vous aide à trouver les associations qui peuvent vous soutenir<br>
+                        selon votre situation et vos besoins.
+                    </p>
+                    <div class="flex gap-6">
+                        <div class="flex flex-col gap-4 ">
+                            <div class="flex items-center gap-3.5">
+                                <span class="bg-amber-600  rounded-full"><svg xmlns="http://www.w3.org/2000/svg"
+                                        width="20" height="20" fill="#000000" viewBox="0 0 256 256">
+                                        <path
+                                            d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z">
+                                        </path>
+                                    </svg></span>
+                                <p>Exprimez votre situation</p>
+                            </div>
+                            <div class="flex items-center gap-3.5">
+                                <span class="bg-amber-600  rounded-full"><svg xmlns="http://www.w3.org/2000/svg"
+                                        width="20" height="20" fill="#000000" viewBox="0 0 256 256">
+                                        <path
+                                            d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z">
+                                        </path>
+                                    </svg></span>
+                                <p>Recherchez une association</p>
+                            </div>
+                            <div class="flex items-center gap-3.5">
+                                <span class="bg-amber-600  rounded-full"><svg xmlns="http://www.w3.org/2000/svg"
+                                        width="20" height="20" fill="#000000" viewBox="0 0 256 256">
+                                        <path
+                                            d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z">
+                                        </path>
+                                    </svg></span>
+                                <p>Lorem, ipsum dolor.</p>
+                            </div>
+                        </div>
+                        <div class="flex flex-col gap-4 ">
+                            <div class="flex items-center gap-3.5">
+                                <span class="bg-amber-600  rounded-full"><svg xmlns="http://www.w3.org/2000/svg"
+                                        width="20" height="20" fill="#000000" viewBox="0 0 256 256">
+                                        <path
+                                            d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z">
+                                        </path>
+                                    </svg></span>
+                                <p>Exprimez votre situation</p>
+                            </div>
+                            <div class="flex items-center gap-3.5">
+                                <span class="bg-amber-600  rounded-full"><svg xmlns="http://www.w3.org/2000/svg"
+                                        width="20" height="20" fill="#000000" viewBox="0 0 256 256">
+                                        <path
+                                            d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z">
+                                        </path>
+                                    </svg></span>
+                                <p>Demandez un accompagnement</p>
+                            </div>
+                            <div class="flex items-center gap-3.5">
+                                <span class="bg-amber-600  rounded-full"><svg xmlns="http://www.w3.org/2000/svg"
+                                        width="20" height="20" fill="#000000" viewBox="0 0 256 256">
+                                        <path
+                                            d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z">
+                                        </path>
+                                    </svg></span>
+                                <p>Lorem, ipsum dolor.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <!-- div-image -->
+
+                <div
+                    class="bg-[url('/public/images/image1.png')] h-[50vh] w-[45vw] bg-no-repeat bg-cover  relative shadow-lg z-0">
+                    <img src="./public/images/image2.png" alt="" width="200vw" height="200vh"
+                        class="rounded absolute left-[-10%] top-[30vh] rounded-3xl border-8 border-white z-0">
+                    <img src="./public/images/image3.png" alt="" width="200vw" height="200vh"
+                        class="rounded absolute right-[-5%] top-[40vh] rounded-3xl border-8 border-white z-0">
+
+
+                </div>
+            </div>
+        </section>
+        <!-- section-en-tant-que-association -->
+        <section class="flex flex-col items-center bg-[#FFFFFF] gap-10">
+            <div class="space-y-6 text-center">
+                <p>en tant que association</p>
+                <!-- class="bg-amber-600 text-[black] rounded-full p-2 w-fit text-center" -->
+                <h1 class="font-bold text-2xl">Que vous offre cette plateforme?</h1>
+                <p class="text-[gray]">
+                    Rejoignez un réseau d'associations engagées dans la lutte contre les violences <br>
+                    faites aux femmes. Notre plateforme vous permet de valoriser vos actions, <br>
+                    de découvrir les besoins des femmes et de leur proposer un accompagnement <br>
+                    adapté.
                 </p>
             </div>
-            <div class="flex flex-col gap-2 bg-[#FFFFFF] p-4 border border-[#F95E4D] justify-center items-center rounded-2xl shadow-2xl">
-                <span class="bg-amber-600 rounded-full p-2 "><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#000000" viewBox="0 0 256 256"><path d="M254.3,107.91,228.78,56.85a16,16,0,0,0-21.47-7.15L182.44,62.13,130.05,48.27a8.14,8.14,0,0,0-4.1,0L73.56,62.13,48.69,49.7a16,16,0,0,0-21.47,7.15L1.7,107.9a16,16,0,0,0,7.15,21.47l27,13.51,55.49,39.63a8.06,8.06,0,0,0,2.71,1.25l64,16a8,8,0,0,0,7.6-2.1l55.07-55.08,26.42-13.21a16,16,0,0,0,7.15-21.46Zm-54.89,33.37L165,113.72a8,8,0,0,0-10.68.61C136.51,132.27,116.66,130,104,122L147.24,80h31.81l27.21,54.41ZM41.53,64,62,74.22,36.43,125.27,16,115.06Zm116,119.13L99.42,168.61l-49.2-35.14,28-56L128,64.28l9.8,2.59-45,43.68-.08.09a16,16,0,0,0,2.72,24.81c20.56,13.13,45.37,11,64.91-5L188,152.66Zm62-57.87-25.52-51L214.47,64,240,115.06Zm-87.75,92.67a8,8,0,0,1-7.75,6.06,8.13,8.13,0,0,1-1.95-.24L80.41,213.33a7.89,7.89,0,0,1-2.71-1.25L51.35,193.26a8,8,0,0,1,9.3-13l25.11,17.94L126,208.24A8,8,0,0,1,131.82,217.94Z"></path></svg></span>
-                <h2 class="font-bold">Proposez votre accompagnement</h2>
-                <p  class="text-[gray]">
-                Manifestez votre intérêt et proposez un soutien adapté <br>
-                aux besoins exprimés.
-                </p>
-            </div >
-                <div class="flex flex-col gap-2 bg-[#FFFFFF] p-4 border border-[#F95E4D] justify-center items-center rounded-2xl shadow-2xl">
-                <span class="bg-amber-600 rounded-full p-2 "><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#000000" viewBox="0 0 256 256"><path d="M132,24A100.11,100.11,0,0,0,32,124v84a16,16,0,0,0,16,16h84a100,100,0,0,0,0-200Zm0,184H48V124a84,84,0,1,1,84,84Zm12-80a12,12,0,1,1-12-12A12,12,0,0,1,144,128Zm-44,0a12,12,0,1,1-12-12A12,12,0,0,1,100,128Zm88,0a12,12,0,1,1-12-12A12,12,0,0,1,188,128Z"></path></svg></span>
-                <h2 class="font-bold">Facilitez vos échanges</h2>
-                <p  class="text-[gray]">
-             Échangez avec les femmes et assurez le suivi des demandes <br>
-             d'accompagnement.
-                </p>
+            <div class="flex gap-6 mx-20">
+                <div
+                    class="flex flex-col gap-2 bg-[#FFFFFF] p-4 border border-[#F95E4D] justify-center items-center rounded-2xl shadow-2xl">
+                    <span class="bg-amber-600 rounded-full p-2 "><svg xmlns="http://www.w3.org/2000/svg" width="20"
+                            height="20" fill="#000000" viewBox="0 0 256 256">
+                            <path
+                                d="M216,96A88,88,0,1,0,72,163.83V240a8,8,0,0,0,11.58,7.16L128,225l44.43,22.21A8.07,8.07,0,0,0,176,248a8,8,0,0,0,8-8V163.83A87.85,87.85,0,0,0,216,96ZM56,96a72,72,0,1,1,72,72A72.08,72.08,0,0,1,56,96ZM168,227.06l-36.43-18.21a8,8,0,0,0-7.16,0L88,227.06V174.37a87.89,87.89,0,0,0,80,0ZM128,152A56,56,0,1,0,72,96,56.06,56.06,0,0,0,128,152Zm0-96A40,40,0,1,1,88,96,40,40,0,0,1,128,56Z">
+                            </path>
+                        </svg></span>
+                    <h2 class="font-bold">Valorisez votre association</h2>
+                    <p class="text-[gray]">Créez votre profil, présentez vos missions, <br>
+                        vos services et vos domaines d'intervention.</p>
+                </div>
+                <div
+                    class="flex flex-col gap-2 bg-[#FFFFFF] p-4 border border-[#F95E4D] justify-center items-center rounded-2xl shadow-2xl">
+                    <span class="bg-amber-600 rounded-full p-2 "><svg xmlns="http://www.w3.org/2000/svg" width="20"
+                            height="20" fill="#000000" viewBox="0 0 256 256">
+                            <path
+                                d="M117.25,157.92a60,60,0,1,0-66.5,0A95.83,95.83,0,0,0,3.53,195.63a8,8,0,1,0,13.4,8.74,80,80,0,0,1,134.14,0,8,8,0,0,0,13.4-8.74A95.83,95.83,0,0,0,117.25,157.92ZM40,108a44,44,0,1,1,44,44A44.05,44.05,0,0,1,40,108Zm210.14,98.7a8,8,0,0,1-11.07-2.33A79.83,79.83,0,0,0,172,168a8,8,0,0,1,0-16,44,44,0,1,0-16.34-84.87,8,8,0,1,1-5.94-14.85,60,60,0,0,1,55.53,105.64,95.83,95.83,0,0,1,47.22,37.71A8,8,0,0,1,250.14,206.7Z">
+                            </path>
+                        </svg></span>
+                    <h2 class="font-bold">Découvrez les demandes d'aide</h2>
+                    <p class="text-[gray]">
+                        Accédez aux situations partagées anonymement par <br>
+                        les femmes et identifiez leurs besoins.
+                    </p>
+                </div>
+                <div
+                    class="flex flex-col gap-2 bg-[#FFFFFF] p-4 border border-[#F95E4D] justify-center items-center rounded-2xl shadow-2xl">
+                    <span class="bg-amber-600 rounded-full p-2 "><svg xmlns="http://www.w3.org/2000/svg" width="20"
+                            height="20" fill="#000000" viewBox="0 0 256 256">
+                            <path
+                                d="M254.3,107.91,228.78,56.85a16,16,0,0,0-21.47-7.15L182.44,62.13,130.05,48.27a8.14,8.14,0,0,0-4.1,0L73.56,62.13,48.69,49.7a16,16,0,0,0-21.47,7.15L1.7,107.9a16,16,0,0,0,7.15,21.47l27,13.51,55.49,39.63a8.06,8.06,0,0,0,2.71,1.25l64,16a8,8,0,0,0,7.6-2.1l55.07-55.08,26.42-13.21a16,16,0,0,0,7.15-21.46Zm-54.89,33.37L165,113.72a8,8,0,0,0-10.68.61C136.51,132.27,116.66,130,104,122L147.24,80h31.81l27.21,54.41ZM41.53,64,62,74.22,36.43,125.27,16,115.06Zm116,119.13L99.42,168.61l-49.2-35.14,28-56L128,64.28l9.8,2.59-45,43.68-.08.09a16,16,0,0,0,2.72,24.81c20.56,13.13,45.37,11,64.91-5L188,152.66Zm62-57.87-25.52-51L214.47,64,240,115.06Zm-87.75,92.67a8,8,0,0,1-7.75,6.06,8.13,8.13,0,0,1-1.95-.24L80.41,213.33a7.89,7.89,0,0,1-2.71-1.25L51.35,193.26a8,8,0,0,1,9.3-13l25.11,17.94L126,208.24A8,8,0,0,1,131.82,217.94Z">
+                            </path>
+                        </svg></span>
+                    <h2 class="font-bold">Proposez votre accompagnement</h2>
+                    <p class="text-[gray]">
+                        Manifestez votre intérêt et proposez un soutien adapté <br>
+                        aux besoins exprimés.
+                    </p>
+                </div>
+                <div
+                    class="flex flex-col gap-2 bg-[#FFFFFF] p-4 border border-[#F95E4D] justify-center items-center rounded-2xl shadow-2xl">
+                    <span class="bg-amber-600 rounded-full p-2 "><svg xmlns="http://www.w3.org/2000/svg" width="20"
+                            height="20" fill="#000000" viewBox="0 0 256 256">
+                            <path
+                                d="M132,24A100.11,100.11,0,0,0,32,124v84a16,16,0,0,0,16,16h84a100,100,0,0,0,0-200Zm0,184H48V124a84,84,0,1,1,84,84Zm12-80a12,12,0,1,1-12-12A12,12,0,0,1,144,128Zm-44,0a12,12,0,1,1-12-12A12,12,0,0,1,100,128Zm88,0a12,12,0,1,1-12-12A12,12,0,0,1,188,128Z">
+                            </path>
+                        </svg></span>
+                    <h2 class="font-bold">Facilitez vos échanges</h2>
+                    <p class="text-[gray]">
+                        Échangez avec les femmes et assurez le suivi des demandes <br>
+                        d'accompagnement.
+                    </p>
+                </div>
             </div>
-         </div>
-       </section>
-    
+        </section>
+
+    </div>
 </body>
+
 </html>
