@@ -749,6 +749,12 @@
     .max-sm\:h-full {
       height: 100%;
     }
+    .max-sm\:w-\[30\%\] {
+      width: 30%;
+    }
+    .max-sm\:w-\[30\] {
+      width: 30;
+    }
     .max-sm\:w-fit {
       width: fit-content;
     }
@@ -824,6 +830,9 @@
     }
     .lg\:w-\[45vw\] {
       width: 45vw;
+    }
+    .lg\:w-\[90\%\] {
+      width: 90%;
     }
     .lg\:flex-col {
       flex-direction: column;
