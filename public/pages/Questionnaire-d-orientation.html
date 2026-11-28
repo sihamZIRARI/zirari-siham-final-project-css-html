@@ -8,8 +8,8 @@
     <link href="../css/output.css" rel="stylesheet">
 </head>
 
-<body class=" bg-[#FCEEE8]">
-       <header class="flex justify-between lg:items-center bg-[white] rounded-full  px-6 fixed lg:left-[2rem] lg:right-[2rem] lg:top-[1rem] z-50
+<body class=" bg-[pink] space-y-4">
+       <header class="flex justify-between lg:items-center bg-[white] rounded-full  px-6 fixed lg:left-[2rem] lg:right-[2rem] top-[1rem] z-50
             max-sm:w-full">
             <div>
                 <img src="../images/logo.png" alt="" width="100px">
@@ -42,7 +42,7 @@
                         </path>
                     </svg>
                 </div>
-                <div class="">
+                <div class=" lg:hidden">
                     <label for="responsive"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
                             fill="#000000" viewBox="0 0 256 256">
                             <path
@@ -67,7 +67,7 @@
 
 
         </header>
-    <!-- section1-espace-victime -->
+    <!-- section1-polyvalente -->
     <section class="mt-36">
         <div
             class="bg-[#F6F6F7]  max-sm:px-6 max-sm:flex-col p-2 rounded-full flex lg:flex-row lg:justify-center lg:gap-5 lg:items-center w-fit mx-auto ">
@@ -77,9 +77,9 @@
         </div>
     </section>
     <!-- section-form -->
-    <section class="flex  lg:items-center lg:justify-center gap-20 max-sm:mx-6 ">
-        <div class="flex  lg:items-center lg:justify-center gap-20 max-sm:flex-col">
-            <div class="space-y-6 ">
+    <section class="max-sm:mx-1.5 flex  lg:items-center lg:justify-center gap-20 max-sm:flex-col">
+        <div class="flex  lg:items-center lg:justify-center gap-20 max-sm:flex-col max-sm:mx-1.5 ">
+            <div class="space-y-6 max-sm:mx-7">
                 <h1 class="font-bold text-2xl">Parlons-en en toute sécurité</h1>
                 <p class="text-[gray] ">
                     Vous n’êtes pas seule. Décrivez votre situation simplement et nous vous orientons <br>
@@ -88,39 +88,43 @@
                 <img src="../images/logo.png" alt="" class="" width="300px" height="300px">
             </div>
             <!-- div-form -->
-            <div class="bg-[#FFFFFF] shadow-2xl rounded-2xl p-10 space-y-3 lg:w-full max-sm:w-[90%]">
+            <div class="bg-[#FFFFFF] shadow-2xl rounded-2xl lg:p-10 max-sm:p-2 space-y-3 w-full">
                 <div>
                     <h1 class="text-[#8A121D] font-bold text-xl">Enregistrer votre situation</h1>
                 </div>
                 <form action="" class="space-y-6">
-                    <div class="flex lg:gap-90">
-                        <label for="" class="font-bold">Nom</label>
-                        <label for="" class="font-bold">Ville</label>
-                    </div>
-                    <div class="flex gap-4 ">
+                    <div class="flex lg:justify-between gap-2">
+                       <div class="flex-1">
+                         <label for="" class="font-bold">Nom:</label><br>
                         <input type="text" placeholder="Ex:siham"
-                            class="border border-[gray] pl-2 py-2 w-[50%] rounded-xl focus:outline-[#8A121D]">
+                            class="border border-[gray] pl-2 py-2 w-full rounded-xl focus:outline-[#8A121D]"><br>
+                       </div>
+                           <div class="flex-1">
+                             <label for="" class="font-bold">Ville:</label> <br>
                         <select name="" id=""
-                            class="border border-[gray] pl-2 py-2 w-[50%] rounded-xl focus:outline-[#8A121D]">
+                            class="border border-[gray] pl-2 py-2 w-full rounded-xl focus:outline-[#8A121D]">
                             <option value="">Casablanca</option>
                             <option value="">Rabat</option>
                             <option value="">Marrakech</option>
                             <option value="">Fès</option>
                         </select>
+                           </div>
                     </div>
-                    <div class="flex lg:gap-70 ">
-                        <label for="" class="font-bold">Besoin principal</label>
-                        <label for="" class="font-bold">Téléphone ou Email</label>
-                    </div>
-                    <div class="flex gap-4 ">
+                    <div class="flex gap-2 ">
+                        <div class="flex-1">
+                             <label for="" class="font-bold">Besoin principal:</label><br>
                         <select name="" id=""
-                            class="border border-[gray] pl-2 py-2 w-[50%]  rounded-xl focus:outline-[#8A121D]">
+                            class="border border-[gray] pl-2 py-2  w-full rounded-xl focus:outline-[#8A121D]">
                             <option value="">Soutien psychologique</option>
                             <option value="">Accompagnement social & emploi</option>
                             <option value="">Protection & enfants</option>
                         </select>
+                        </div>
+                        <div class="flex-1">
+                            <label for="" class="font-bold">Téléphone</label> <br>
                         <input type="tel" placeholder="ex:06 00 00 00 00"
-                            class="border border-[gray] pl-2 py-2 w-[50%]  rounded-xl focus:outline-[#8A121D]">
+                            class="border border-[gray] pl-2 py-2 w-full  rounded-xl focus:outline-[#8A121D]">
+                        </div>
                     </div>
                     <div class="">
                         <label for="" class="font-bold">Votre situation</label><br>
@@ -159,23 +163,23 @@
         </div>
     </section>
            <!-- footer -->
-             <footer class="bg-[#FCEEE8] w-full flex flex-col gap-4 pt-4">
+              <footer class="bg-black/40 w-full flex flex-col gap-4 pt-4">
 
 
             <div class="flex items-center max-sm:flex-col lg:justify-center lg:gap-40 max-sm:gap-10">
                 <div class="flex gap-10
               flex-col  ">
-                    <a href="./index.html" class="text-[#5D0612]   font-mono font-bold">Homme</a>
-                    <a href="./public/pages/recherch-association.html"
+                    <a href="../../index.html" class="text-[#5D0612]   font-mono font-bold">Homme</a>
+                    <a href="./recherch-association.html"
                         class="text-[#5D0612]  font-mono font-bold">Espace
                         victime</a>
-                    <a href="./public/pages/victime-list.html"
+                    <a href="./victime-list.html"
                         class="text-[#5D0612]  font-mono font-bold"> Espace
                         association</a>
                 </div>
-                <div>
+                <div class="space-y-2">
                     <h1 class="text-[#5D0612] font-bold text-2xl">écrire comentaire </h1>
-                    <textarea name="" id="" cols="30" rows="6"
+                    <textarea name="" id="" cols="30" rows="4"
                         class="bg-[#FDF7F5] rounded focus:border-border-amber-600 border-[#630915] p-4" placeholder="exprimer votre experience dans la plateforme"></textarea>
                 </div>
             </div>
