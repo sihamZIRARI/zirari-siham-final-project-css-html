@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="../css/output.css" rel="stylesheet">
+</head>
+<body>
+    
+<section class="relative bg-[url('/public/images/image8.webp')] min-h-screen w-full bg-no-repeat bg-cover bg-center py-20 px-4 before:absolute before:inset-0 before:bg-black/50">
+
+    <div class="relative z-10 flex flex-col lg:w-[70%] w-full  rounded-2xl shadow-2xl bg-white mx-auto p-8 max-sm:p-5 space-y-6">
+
+        <!-- titre -->
+        <div class="text-center space-y-2">
+            <h1 class="font-bold text-2xl max-sm:text-xl text-amber-600">
+                Créer votre présence sur notre plateforme
+            </h1>
+            <p class="text-gray-500 text-sm">
+                Présentez votre association et facilitez les échanges avec les femmes qui ont besoin de votre accompagnement.
+            </p>
+        </div>
+
+        <!-- form -->
+        <form action="" class="space-y-5">
+            <div class="flex gap-4 max-sm:flex-col">
+
+                <div class="flex-1 space-y-2">
+                    <label class="font-semibold text-sm text-gray-700">Nom de l'association</label>
+                    <input type="text" placeholder="Nom de votre association"
+                        class="w-full border border-gray-300 p-3 rounded-lg outline-none focus:border-amber-600">
+                </div>
+
+                <div class="flex-1 space-y-2">
+                    <label class="font-semibold text-sm text-gray-700">Adresse e-mail</label>
+                    <input type="email" placeholder="exemple@gmail.com"
+                        class="w-full border border-gray-300 p-3 rounded-lg outline-none focus:border-amber-600">
+                </div>
+
+            </div>
+            <div class="flex gap-4 max-sm:flex-col">
+
+                <div class="flex-1 space-y-2">
+                    <label class="font-semibold text-sm text-gray-700">Numéro de téléphone</label>
+                    <input type="tel" placeholder="06 00 00 00 00"
+                        class="w-full border border-gray-300 p-3 rounded-lg outline-none focus:border-amber-600">
+                </div>
+
+                <div class="flex-1 space-y-2">
+                    <label class="font-semibold text-sm text-gray-700">Lien du site web</label>
+                    <input type="url" placeholder="https://www.exemple.ma"
+                        class="w-full border border-gray-300 p-3 rounded-lg outline-none focus:border-amber-600">
+                </div>
+
+            </div>
+            <div class="space-y-2">
+                <label class="font-semibold text-sm text-gray-700">image de l'association</label>
+                <input type="file" accept="image/*"
+                    class="w-full border border-gray-300 p-3 rounded-lg text-gray-500">
+            </div>
+            <div class="space-y-2">
+                <label class="font-semibold text-sm text-gray-700">Description de l'association</label>
+                <textarea rows="4" placeholder="Présentez votre association, ses missions et les services qu'elle propose..."
+                    class="w-full border border-gray-300 p-3 rounded-lg outline-none focus:border-amber-600 resize-none"></textarea>
+            </div>
+            <div class="text-center pt-2">
+                <a href="./recherch-association.html"class="bg-amber-600 hover:bg-amber-700 transition text-white font-semibold py-3 px-16 max-sm:w-full rounded-full shadow-md">Créer mon profil</a>
+            </div>
+
+        </form>
+    </div>
+</section>
+
+</body>
+</html>

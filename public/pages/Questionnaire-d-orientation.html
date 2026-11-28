@@ -9,17 +9,21 @@
 </head>
 
 <body class=" bg-[#FCEEE8]">
-        <header class="flex justify-between lg:items-center bg-[white] rounded-full  px-6 lg:fixed lg:left-[2rem] lg:right-[2rem] lg:top-[1rem] z-50
+       <header class="flex justify-between lg:items-center bg-[white] rounded-full  px-6 fixed lg:left-[2rem] lg:right-[2rem] lg:top-[1rem] z-50
             max-sm:w-full">
             <div>
                 <img src="../images/logo.png" alt="" width="100px">
             </div>
-            <div class="flex lg:gap-10
-             max-sm:hidden ">
-                <a href="./index.html" class="text-[#5D0612]  font-mono font-bold">Homme</a>
-                <a href="./public/pages/recherch-association.html" class="text-[#5D0612] font-mono font-bold">Espace
+            <input type="checkbox" name="" id="responsive" class="peer hidden">
+            <div
+                class="flex lg:gap-10
+              max-sm:flex-col max-sm:bg-[#5D0612] max-sm:hidden max-sm:rounded max-sm:w-full max-sm:absolute max-sm:top-20 max-sm:left-0 max-sm:justify-center gap-7 max-sm:peer-checked:flex max-sm:pl-4">
+                <a href="../../index.html" class="lg:text-[#5D0612]  max-sm:text-white font-mono font-bold">Homme</a>
+                <a href="./recherch-association.html"
+                    class="lg:text-[#5D0612] max-sm:text-white font-mono font-bold">Espace
                     victime</a>
-                <a href="./public/pages/victime-list.html" class="text-[#5D0612] font-mono font-bold"> Espace
+                <a href="./victime-list.html"
+                    class="lg:text-[#5D0612] max-sm:text-white font-mono font-bold"> Espace
                     association</a>
             </div>
             <div class="flex gap-4 items-center">
@@ -38,8 +42,14 @@
                         </path>
                     </svg>
                 </div>
-                <div class="lg:hidden">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="#000000" viewBox="0 0 256 256"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"></path></svg>
+                <div class="">
+                    <label for="responsive"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                            fill="#000000" viewBox="0 0 256 256">
+                            <path
+                                d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z">
+                            </path>
+                        </svg></label>
+
                 </div>
                 <div class=" bg-[#FDF7F5] rounded-full border border-[#630915] flex lg:items-center lg:justify-center gap-10 w-fit py-2 px-10 
                 max-sm:hidden ">
