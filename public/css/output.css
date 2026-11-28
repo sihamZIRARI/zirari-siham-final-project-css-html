@@ -256,6 +256,9 @@
   .hidden {
     display: none;
   }
+  .table {
+    display: table;
+  }
   .h-\[50vh\] {
     height: 50vh;
   }
@@ -280,6 +283,12 @@
   .flex-1 {
     flex: 1;
   }
+  .border-collapse {
+    border-collapse: collapse;
+  }
+  .resize {
+    resize: both;
+  }
   .resize-none {
     resize: none;
   }
@@ -300,6 +309,9 @@
   }
   .gap-2\.5 {
     gap: calc(var(--spacing) * 2.5);
+  }
+  .gap-3 {
+    gap: calc(var(--spacing) * 3);
   }
   .gap-3\.5 {
     gap: calc(var(--spacing) * 3.5);
@@ -324,6 +336,9 @@
   }
   .gap-28 {
     gap: calc(var(--spacing) * 28);
+  }
+  .gap-40 {
+    gap: calc(var(--spacing) * 40);
   }
   :where(.space-y-2 > :not(:last-child)) {
     --tw-space-y-reverse: 0;
@@ -545,6 +560,9 @@
     --tw-font-weight: var(--font-weight-semibold);
     font-weight: var(--font-weight-semibold);
   }
+  .text-\[\#5D0612\] {
+    color: #5D0612;
+  }
   .text-\[\#8A121D\] {
     color: #8A121D;
   }
@@ -569,6 +587,9 @@
   .text-white {
     color: var(--color-white);
   }
+  .underline {
+    text-decoration-line: underline;
+  }
   .shadow-2xl {
     --tw-shadow: 0 25px 50px -12px var(--tw-shadow-color, rgb(0 0 0 / 0.25));
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
@@ -580,6 +601,10 @@
   .shadow-md {
     --tw-shadow: 0 4px 6px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 2px 4px -2px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .outline {
+    outline-style: var(--tw-outline-style);
+    outline-width: 1px;
   }
   .transition {
     transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events;
@@ -649,6 +674,9 @@
     .max-sm\:mx-6 {
       margin-inline: calc(var(--spacing) * 6);
     }
+    .max-sm\:flex {
+      display: flex;
+    }
     .max-sm\:hidden {
       display: none;
     }
@@ -678,6 +706,9 @@
     }
     .max-sm\:gap-6 {
       gap: calc(var(--spacing) * 6);
+    }
+    .max-sm\:gap-10 {
+      gap: calc(var(--spacing) * 10);
     }
     .max-sm\:gap-30 {
       gap: calc(var(--spacing) * 30);
@@ -763,6 +794,9 @@
     .lg\:items-center {
       align-items: center;
     }
+    .lg\:justify-around {
+      justify-content: space-around;
+    }
     .lg\:justify-center {
       justify-content: center;
     }
@@ -777,6 +811,9 @@
     }
     .lg\:gap-36 {
       gap: calc(var(--spacing) * 36);
+    }
+    .lg\:gap-40 {
+      gap: calc(var(--spacing) * 40);
     }
     .lg\:gap-70 {
       gap: calc(var(--spacing) * 70);
@@ -923,15 +960,15 @@
   inherits: false;
   initial-value: 0 0 #0000;
 }
-@property --tw-content {
-  syntax: "*";
-  initial-value: "";
-  inherits: false;
-}
 @property --tw-outline-style {
   syntax: "*";
   inherits: false;
   initial-value: solid;
+}
+@property --tw-content {
+  syntax: "*";
+  initial-value: "";
+  inherits: false;
 }
 @layer properties {
   @supports ((-webkit-hyphens: none) and (not (margin-trim: block))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
@@ -962,8 +999,8 @@
       --tw-ring-offset-width: 0px;
       --tw-ring-offset-color: #fff;
       --tw-ring-offset-shadow: 0 0 #0000;
-      --tw-content: "";
       --tw-outline-style: solid;
+      --tw-content: "";
     }
   }
 }
