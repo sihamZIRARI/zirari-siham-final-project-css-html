@@ -1,287 +1,313 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-   <link href="../css/output.css" rel="stylesheet">
-     <link rel="stylesheet" href="../css/style.css">
+    <title>Espace association — NL9AWHAL</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link href="../css/output.css" rel="stylesheet">
 </head>
-<body >
-  <div class="body">
-    <header class="flex justify-between lg:items-center bg-[white] rounded-full  px-6 fixed lg:left-[2rem] lg:right-[2rem] top-[1rem] z-50
-            max-sm:w-full">
-            <div>
-                <img src="../images/logo.png" alt="" width="100px">
-            </div>
-            <input type="checkbox" name="" id="responsive" class="peer hidden">
-            <div
-                class="flex lg:gap-10
-              max-sm:flex-col max-sm:bg-[#5D0612] max-sm:hidden max-sm:rounded max-sm:w-full max-sm:absolute max-sm:top-20 max-sm:left-0 max-sm:justify-center gap-7 max-sm:peer-checked:flex max-sm:pl-4">
-                <a href="../../index.html" class="lg:text-[#5D0612]  max-sm:text-white font-mono font-bold">Homme</a>
-                <a href="./recherch-association.html"
-                    class="lg:text-[#5D0612] max-sm:text-white font-mono font-bold">Espace
-                    victime</a>
-                <a href="./victime-list.html"
-                    class="lg:text-[#5D0612] max-sm:text-white font-mono font-bold"> Espace
-                    association</a>
-            </div>
-            <div class="flex gap-4 items-center">
-                <div>
-                    <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="#5D0612" viewBox="0 0 256 256">
-                        <path
-                            d="M128,24h0A104,104,0,1,0,232,128,104.12,104.12,0,0,0,128,24Zm87.62,96H175.79C174,83.49,159.94,57.67,148.41,42.4A88.19,88.19,0,0,1,215.63,120ZM96.23,136h63.54c-2.31,41.61-22.23,67.11-31.77,77C118.45,203.1,98.54,177.6,96.23,136Zm0-16C98.54,78.39,118.46,52.89,128,43c9.55,9.93,29.46,35.43,31.77,77Zm11.36-77.6C96.06,57.67,82,83.49,80.21,120H40.37A88.19,88.19,0,0,1,107.59,42.4ZM40.37,136H80.21c1.82,36.51,15.85,62.33,27.38,77.6A88.19,88.19,0,0,1,40.37,136Zm108,77.6c11.53-15.27,25.56-41.09,27.38-77.6h39.84A88.19,88.19,0,0,1,148.41,213.6Z">
-                        </path>
-                    </svg>
-                </div>
-                <!-- icon-searsh-mobil -->
-                <div class="lg:hidden">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="#630915" viewBox="0 0 256 256">
-                        <path
-                            d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z">
-                        </path>
-                    </svg>
-                </div>
-                <div class=" lg:hidden">
-                    <label for="responsive"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
-                            fill="#000000" viewBox="0 0 256 256">
-                            <path
-                                d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z">
-                            </path>
-                        </svg></label>
 
-                </div>
-                <div class=" bg-[#FDF7F5] rounded-full border border-[#630915] flex lg:items-center lg:justify-center gap-10 w-fit py-2 px-10 
-                max-sm:hidden ">
-                    <input type="text" placeholder="victime,association" class="focus:outline-0">
-                    <a href=""><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="#630915"
-                            viewBox="0 0 256 256">
-                            <path
-                                d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z">
-                            </path>
-                        </svg>
-                    </a>
-                </div>
+<body class="bg-cream font-sans text-ink antialiased">
 
-            </div>
-
-
-        </header>
-    <!-- section-section-polivalente -->
-        <section class="mt-36">
-        <div
-            class="bg-[#F6F6F7]  max-sm:px-6 max-sm:flex-col p-2 rounded-full flex lg:flex-row lg:justify-center lg:gap-5 lg:items-center w-fit mx-auto ">
-            <a href="./victime-list.html" class=" p-2 rounded-full bg-gradient-to-r from-[#8A121D] to-[#5B0713]">Rechercher victime</a>
-            <a href="./inscription.html" class=" p-2 rounded-full ">créer mon compte</a>
-            
-
-        </div>
-    </section>
-     <section class="section2-vitm-list">
-        <div class="container">
-           <div class="victime1">
-             <div class="content1">
-                <p >Besoin</p>
-                <h1>Soutien psychologique</h1>
-            </div>
-            <div class="content2">
-                <h1>situation</h1>
-                <p >
-                    Salma est mariée et mère d'une petite fille de 4 ans. <br>
-                     Depuis plusieurs mois, elle subit des violences <br>
-                     psychologiques et physiques de la part de son mari.
-                </p>
-            </div>
-            <div class="content3">
-                <img src="../images/image5.png" alt="">
-                <div>
-                    <p>salma</p>
-                    <p class="para-aide-content3">En recherche d'aide</p>
-                </div>
-            </div>
-            <hr>
-            <div class="content4">
-                <p>20ans</p>
-                <p>Il y a 2 ans</p>
-            </div>
-            <a href="./inscription.html" class="button-contact">contacter</a>
-           </div>
-           <!-- vctime2 -->
-           <div class="victime1">
-             <div class="content1">
-                <p >Besoin</p>
-                <h1>Protection et assistance médicale</h1>
-            </div>
-            <div class="content2">
-                <h1>situation</h1>
-                <p >
-                    Une femme de 32 ans est régulièrement frappée <br>
-                    par son conjoint. Elle a peur de rentrer chez elle <br>
-                     et ne sait pas comment se protéger.
-                </p>
-            </div>
-            <div class="content3">
-                <div class="img-anon"></div>
-                <div>
-                    <p>anonyme</p>
-                    <p class="para-aide-content3">En recherche d'aide</p>
-                </div>
-            </div>
-            <hr>
-            <div class="content4">
-                <p>32ans</p>
-                <p>Il y a 4 semaine</p>
-            </div>
-            <a href="./inscription.html" class="button-contact">contacter</a>
-           </div>
-           <!-- victime3 -->
-           <div class="victime1">
-             <div class="content1">
-                <p >Besoin</p>
-                <h1>Accompagnement juridique.</h1>
-            </div>
-            <div class="content2">
-                <h1>situation</h1>
-                <p >
-                    Une femme de 24 ans fait face à des comportements <br> et 
-                    des propos inappropriés de la part de son supérieur <br> au 
-                    travail. Cette situation affecte son bien-être et elle   <br> souhaiteb
-                     obtenir un accompagnement tout en préservant son emploi.
-                </p>
-            </div>
-            <div class="content3">
-                <img src="../images/image7.jfif" alt="">
-                <div>
-                    <p>zeneb</p>
-                    <p class="para-aide-content3">En recherche d'aide</p>
-                </div>
-            </div>
-            <hr>
-            <div class="content4">
-                <p>24ans</p>
-                <p>Il y a 1 mois</p>
-            </div>
-            <a href="./inscription.html" class="button-contact">contacter</a>
-           </div>
-        </div>
-        <!-- ligne2 -->
-           <div class="container">
-           <div class="victime1">
-             <div class="content1">
-                <p >Besoin</p>
-                <h1>Soutien psychologique</h1>
-            </div>
-            <div class="content2">
-                <h1>situation</h1>
-                <p >
-                    Salma est mariée et mère d'une petite fille de 4 ans. <br>
-                     Depuis plusieurs mois, elle subit des violences <br>
-                     psychologiques et physiques de la part de son mari.
-                </p>
-            </div>
-            <div class="content3">
-                <img src="../images/image5.png" alt="">
-                <div>
-                    <p>salma</p>
-                    <p class="para-aide-content3">En recherche d'aide</p>
-                </div>
-            </div>
-            <hr>
-            <div class="content4">
-                <p>20ans</p>
-                <p>Il y a 2 ans</p>
-            </div>
-            <a href="./inscription.html" class="button-contact">contacter</a>
-           </div>
-           <!-- vctime2 -->
-           <div class="victime1">
-             <div class="content1">
-                <p >Besoin</p>
-                <h1>Protection et assistance médicale</h1>
-            </div>
-            <div class="content2">
-                <h1>situation</h1>
-                <p >
-                    Une femme de 32 ans est régulièrement frappée <br>
-                    par son conjoint. Elle a peur de rentrer chez elle <br>
-                     et ne sait pas comment se protéger.
-                </p>
-            </div>
-            <div class="content3">
-                <div class="img-anon"></div>
-                <div>
-                    <p>anonyme</p>
-                    <p class="para-aide-content3">En recherche d'aide</p>
-                </div>
-            </div>
-            <hr>
-            <div class="content4">
-                <p>32ans</p>
-                <p>Il y a 4 semaine</p>
-            </div>
-            <a href="./inscription.html" class="button-contact">contacter</a>
-           </div>
-           <!-- victime3 -->
-           <div class="victime1">
-             <div class="content1">
-                <p >Besoin</p>
-                <h1>Accompagnement juridique.</h1>
-            </div>
-            <div class="content2">
-                <h1>situation</h1>
-                <p >
-                    Une femme de 24 ans fait face à des comportements <br> et 
-                    des propos inappropriés de la part de son supérieur <br> au 
-                    travail. Cette situation affecte son bien-être et elle   <br> souhaiteb
-                     obtenir un accompagnement tout en préservant son emploi.
-                </p>
-            </div>
-            <div class="content3">
-                <img src="../images/image7.jfif" alt="">
-                <div>
-                    <p>zeneb</p>
-                    <p class="para-aide-content3">En recherche d'aide</p>
-                </div>
-            </div>
-            <hr>
-            <div class="content4">
-                <p>24ans</p>
-                <p>Il y a 1 mois</p>
-            </div>
-            <a href="./inscription.html" class="button-contact">contacter</a>
-           </div>
-        </div>
-     </section>
-            <!-- footer -->
-           <footer class="bg-black/40 w-full flex flex-col gap-4 pt-4">
-
-
-            <div class="flex items-center max-sm:flex-col lg:justify-center lg:gap-40 max-sm:gap-10">
-                <div class="flex gap-10
-              flex-col  ">
-                    <a href="../../index.html" class="text-[#5D0612]   font-mono font-bold">Homme</a>
+    <!-- ============ NAVBAR ============ -->
+    <header class="fixed left-1/2 top-4 z-50 w-[min(96%,1180px)] -translate-x-1/2">
+        <div class="relative">
+            <input type="checkbox" id="responsive" class="peer sr-only">
+            <nav
+                class="flex items-center justify-between gap-4 rounded-full border border-wine-800/10 bg-white/85 px-5 py-3 shadow-lg shadow-wine-900/5 backdrop-blur-md">
+                <a href="../../index.html" class="flex shrink-0 items-center gap-2">
+                    <img src="../images/logo.png" alt="Logo NL9AWHAL" class="h-11 w-auto">
+                </a>
+                <div class="hidden items-center gap-8 lg:flex">
+                    <a href="../../index.html"
+                        class="font-mono text-sm font-bold text-wine-800/80 transition hover:text-wine-700">Accueil</a>
                     <a href="./recherch-association.html"
-                        class="text-[#5D0612]  font-mono font-bold">Espace
+                        class="font-mono text-sm font-bold text-wine-800/80 transition hover:text-wine-700">Espace
                         victime</a>
                     <a href="./victime-list.html"
-                        class="text-[#5D0612]  font-mono font-bold"> Espace
+                        class="relative font-mono text-sm font-bold text-wine-800 after:absolute after:-bottom-1.5 after:left-0 after:h-0.5 after:w-full after:rounded-full after:bg-gold-500 after:content-['']">Espace
                         association</a>
                 </div>
-                <div class="space-y-2">
-                    <h1 class="text-[#5D0612] font-bold text-2xl">écrire comentaire </h1>
-                    <textarea name="" id="" cols="30" rows="4"
-                        class="bg-[#FDF7F5] rounded focus:border-border-amber-600 border-[#630915] p-4" placeholder="exprimer votre experience dans la plateforme"></textarea>
+                <div class="flex items-center gap-2">
+                    <label for="responsive"
+                        class="flex h-10 w-10 cursor-pointer items-center justify-center rounded-full text-wine-800 transition hover:bg-blush-100 lg:hidden"
+                        aria-label="Ouvrir le menu">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor"
+                            viewBox="0 0 256 256">
+                            <path
+                                d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z" />
+                        </svg>
+                    </label>
                 </div>
+            </nav>
+            <div
+                class="mt-2 hidden flex-col gap-1 rounded-3xl border border-wine-800/10 bg-white p-3 shadow-2xl peer-checked:flex lg:hidden">
+                <a href="../../index.html"
+                    class="rounded-2xl px-4 py-3 font-mono text-sm font-bold text-wine-800/80 transition hover:bg-blush-50">Accueil</a>
+                <a href="./recherch-association.html"
+                    class="rounded-2xl px-4 py-3 font-mono text-sm font-bold text-wine-800/80 transition hover:bg-blush-50">Espace
+                    victime</a>
+                <a href="./victime-list.html"
+                    class="rounded-2xl bg-blush-100 px-4 py-3 font-mono text-sm font-bold text-wine-800">Espace
+                    association</a>
             </div>
+        </div>
+    </header>
 
-            <div class="text-center space-y-3">
-                <p class="font-bold">@Copyright Yummy All Rights Reserved</p>
-                <p class="font-bold">développer par <span class="text-amber-600">siham ZIRARI</span></p>
+    <main class="mx-auto max-w-6xl px-6 pb-4 pt-32 lg:pt-40">
+        <!-- en-tête -->
+        <div class="mx-auto max-w-2xl text-center">
+            <span class="font-mono text-sm font-bold uppercase tracking-[0.2em] text-gold-600">Espace association</span>
+            <h1 class="mt-4 font-display text-3xl font-semibold leading-tight text-wine-800 sm:text-4xl">
+                Demandes d'aide des femmes
+            </h1>
+            <p class="mt-4 leading-relaxed text-muted">
+                Consultez les situations partagées anonymement et proposez l'accompagnement qui correspond à votre
+                champ d'action.
+            </p>
+        </div>
+
+        <!-- onglets -->
+        <div
+            class="mx-auto mt-8 flex w-fit flex-col items-center gap-1 rounded-full border border-wine-800/10 bg-white p-1.5 shadow-sm sm:flex-row">
+            <a href="./victime-list.html"
+                class="rounded-full bg-gradient-to-r from-wine-600 to-wine-800 px-5 py-2.5 text-sm font-semibold text-white shadow">Rechercher
+                une victime</a>
+            <a href="./inscription.html"
+                class="rounded-full px-5 py-2.5 text-sm font-semibold text-wine-800/70 transition hover:bg-blush-50 hover:text-wine-800">Créer
+                mon compte</a>
+        </div>
+
+        <!-- filtres -->
+        <div
+            class="mx-auto mt-10 flex max-w-3xl flex-col gap-3 rounded-2xl border border-wine-800/10 bg-white p-3 shadow-sm sm:flex-row sm:items-center">
+            <select
+                class="flex-1 rounded-full border border-wine-800/10 bg-blush-50 px-4 py-2.5 text-sm text-wine-800 focus:outline-none">
+                <option>Tous les besoins</option>
+                <option>Soutien psychologique</option>
+                <option>Protection & médical</option>
+                <option>Accompagnement juridique</option>
+            </select>
+            <select
+                class="flex-1 rounded-full border border-wine-800/10 bg-blush-50 px-4 py-2.5 text-sm text-wine-800 focus:outline-none">
+                <option>Toutes les villes</option>
+                <option>Casablanca</option>
+                <option>Rabat</option>
+                <option>Marrakech</option>
+                <option>Fès</option>
+            </select>
+            <button
+                class="rounded-full bg-gradient-to-r from-wine-600 to-wine-800 px-6 py-2.5 text-sm font-semibold text-white transition hover:opacity-95">Filtrer</button>
+        </div>
+
+        <!-- liste des demandes -->
+        <section class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+
+            <!-- demande 1 -->
+            <article
+                class="flex flex-col rounded-3xl border border-wine-800/5 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-wine-900/10">
+                <div class="flex items-center justify-between">
+                    <span
+                        class="rounded-full bg-blush-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-gold-600">Besoin</span>
+                    <span class="text-xs text-muted">Il y a 2 ans</span>
+                </div>
+                <h3 class="mt-3 font-display text-lg font-semibold text-wine-800">Soutien psychologique</h3>
+                <p class="mt-2 flex-1 text-sm leading-relaxed text-muted">
+                    Salma est mariée et mère d'une petite fille de 4 ans. Depuis plusieurs mois, elle subit des
+                    violences psychologiques et physiques de la part de son mari.
+                </p>
+                <div class="mt-5 flex items-center gap-3 border-t border-wine-800/5 pt-4">
+                    <img src="../images/image5.png" alt="Salma" class="h-11 w-11 rounded-full object-cover">
+                    <div>
+                        <p class="text-sm font-semibold text-wine-800">Salma</p>
+                        <p class="text-xs text-muted">20 ans · En recherche d'aide</p>
+                    </div>
+                </div>
+                <a href="./inscription.html"
+                    class="mt-4 inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-wine-600 to-wine-800 px-5 py-2.5 text-sm font-semibold text-white transition hover:opacity-95">
+                    Contacter
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                        viewBox="0 0 256 256">
+                        <path
+                            d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z" />
+                    </svg>
+                </a>
+            </article>
+
+            <!-- demande 2 -->
+            <article
+                class="flex flex-col rounded-3xl border border-wine-800/5 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-wine-900/10">
+                <div class="flex items-center justify-between">
+                    <span
+                        class="rounded-full bg-blush-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-gold-600">Besoin</span>
+                    <span class="text-xs text-muted">Il y a 4 semaines</span>
+                </div>
+                <h3 class="mt-3 font-display text-lg font-semibold text-wine-800">Protection et assistance médicale</h3>
+                <p class="mt-2 flex-1 text-sm leading-relaxed text-muted">
+                    Une femme de 32 ans est régulièrement frappée par son conjoint. Elle a peur de rentrer chez elle
+                    et ne sait pas comment se protéger.
+                </p>
+                <div class="mt-5 flex items-center gap-3 border-t border-wine-800/5 pt-4">
+                    <span class="flex h-11 w-11 items-center justify-center rounded-full bg-blush-100 text-wine-700">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
+                            viewBox="0 0 256 256">
+                            <path
+                                d="M230.92,212c-15.23-26.33-38.7-45.21-66.09-54.16a72,72,0,1,0-73.66,0C63.78,166.78,40.31,185.66,25.08,212a8,8,0,1,0,13.85,8c18.84-32.56,52.14-52,89.07-52s70.23,19.44,89.07,52a8,8,0,1,0,13.85-8ZM72,96a56,56,0,1,1,56,56A56.06,56.06,0,0,1,72,96Z" />
+                        </svg>
+                    </span>
+                    <div>
+                        <p class="text-sm font-semibold text-wine-800">Anonyme</p>
+                        <p class="text-xs text-muted">32 ans · En recherche d'aide</p>
+                    </div>
+                </div>
+                <a href="./inscription.html"
+                    class="mt-4 inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-wine-600 to-wine-800 px-5 py-2.5 text-sm font-semibold text-white transition hover:opacity-95">
+                    Contacter
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                        viewBox="0 0 256 256">
+                        <path
+                            d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z" />
+                    </svg>
+                </a>
+            </article>
+
+            <!-- demande 3 -->
+            <article
+                class="flex flex-col rounded-3xl border border-wine-800/5 bg-white p-6 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-wine-900/10">
+                <div class="flex items-center justify-between">
+                    <span
+                        class="rounded-full bg-blush-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-gold-600">Besoin</span>
+                    <span class="text-xs text-muted">Il y a 1 mois</span>
+                </div>
+                <h3 class="mt-3 font-display text-lg font-semibold text-wine-800">Accompagnement juridique</h3>
+                <p class="mt-2 flex-1 text-sm leading-relaxed text-muted">
+                    Une femme de 24 ans fait face à des comportements et des propos inappropriés de la part de son
+                    supérieur au travail. Elle souhaite un accompagnement tout en préservant son emploi.
+                </p>
+                <div class="mt-5 flex items-center gap-3 border-t border-wine-800/5 pt-4">
+                    <img src="../images/image7.jfif" alt="Zineb" class="h-11 w-11 rounded-full object-cover">
+                    <div>
+                        <p class="text-sm font-semibold text-wine-800">Zineb</p>
+                        <p class="text-xs text-muted">24 ans · En recherche d'aide</p>
+                    </div>
+                </div>
+                <a href="./inscription.html"
+                    class="mt-4 inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-wine-600 to-wine-800 px-5 py-2.5 text-sm font-semibold text-white transition hover:opacity-95">
+                    Contacter
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                        viewBox="0 0 256 256">
+                        <path
+                            d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z" />
+                    </svg>
+                </a>
+            </article>
+        </section>
+
+        <!-- CTA -->
+        <section class="mx-auto mt-16 max-w-5xl">
+            <div
+                class="relative overflow-hidden rounded-3xl bg-gradient-to-r from-wine-700 to-wine-900 p-8 text-center text-white sm:p-12">
+                <div class="pointer-events-none absolute -left-10 -bottom-10 h-40 w-40 rounded-full bg-gold-400/20 blur-2xl">
+                </div>
+                <h2 class="font-display text-2xl font-semibold">Vous êtes une association ?</h2>
+                <p class="mx-auto mt-3 max-w-xl text-white/75">Créez votre compte pour consulter toutes les demandes,
+                    suivre vos échanges et proposer votre accompagnement.</p>
+                <a href="./inscription.html"
+                    class="mt-6 inline-flex items-center gap-2 rounded-full bg-gold-400 px-7 py-3 font-semibold text-wine-900 transition hover:bg-gold-300">
+                    Créer mon compte
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor"
+                        viewBox="0 0 256 256">
+                        <path
+                            d="M221.66,133.66l-72,72a8,8,0,0,1-11.32-11.32L196.69,136H40a8,8,0,0,1,0-16H196.69L138.34,61.66a8,8,0,0,1,11.32-11.32l72,72A8,8,0,0,1,221.66,133.66Z" />
+                    </svg>
+                </a>
             </div>
+        </section>
+    </main>
 
-        </footer>
-
-  </div>
+    <!-- ============ FOOTER ============ -->
+    <footer class="relative mt-20 overflow-hidden bg-wine-900 text-white/75">
+        <div class="pointer-events-none absolute -right-20 -top-24 h-64 w-64 rounded-full bg-gold-400/10 blur-3xl">
+        </div>
+        <div class="relative mx-auto grid max-w-6xl gap-12 px-6 py-16 md:grid-cols-2 lg:grid-cols-4">
+            <div class="space-y-4">
+                <div class="inline-flex rounded-2xl bg-white p-3">
+                    <img src="../images/logo.png" alt="Logo NL9AWHAL" class="h-10 w-auto">
+                </div>
+                <p class="max-w-xs text-sm leading-relaxed">
+                    NL9AWHAL — Ensemble, brisons le silence. Une plateforme solidaire qui relie les femmes en détresse
+                    aux associations qui peuvent les aider.
+                </p>
+            </div>
+            <div>
+                <h3 class="font-display text-lg font-semibold text-white">Navigation</h3>
+                <ul class="mt-4 space-y-3 text-sm">
+                    <li><a href="../../index.html" class="transition hover:text-gold-300">Accueil</a></li>
+                    <li><a href="./recherch-association.html" class="transition hover:text-gold-300">Espace victime</a>
+                    </li>
+                    <li><a href="./victime-list.html" class="transition hover:text-gold-300">Espace association</a>
+                    </li>
+                    <li><a href="./Questionnaire-d-orientation.html"
+                            class="transition hover:text-gold-300">Questionnaire d'orientation</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="font-display text-lg font-semibold text-white">Besoin d'aide ?</h3>
+                <ul class="mt-4 space-y-3 text-sm">
+                    <li class="flex items-center gap-3">
+                        <span class="text-gold-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor"
+                                viewBox="0 0 256 256">
+                                <path
+                                    d="M222.37,158.46l-47.11-21.11-.13-.06a16,16,0,0,0-15.17,1.4,8.12,8.12,0,0,0-.75.56L134.87,160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16,16,0,0,0,1.32-15.06l0-.12L97.54,33.64a16,16,0,0,0-16.62-9.52A56.26,56.26,0,0,0,32,80c0,79.4,64.6,144,144,144a56.26,56.26,0,0,0,55.88-48.92A16,16,0,0,0,222.37,158.46ZM176,208A128.14,128.14,0,0,1,48,80,40.2,40.2,0,0,1,82.87,40a.61.61,0,0,0,0,.12l21,47L83.2,111.86a6.13,6.13,0,0,0-.57.77,16,16,0,0,0-1,15.7c9.06,18.53,27.73,37.06,46.46,46.11a16,16,0,0,0,15.75-1.14,8.44,8.44,0,0,0,.74-.56L168.89,152l47,21.05h0s.08,0,.11,0A40.21,40.21,0,0,1,176,208Z" />
+                            </svg>
+                        </span>
+                        Ligne d'écoute · 05 22 90 74 30
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="text-gold-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor"
+                                viewBox="0 0 256 256">
+                                <path
+                                    d="M128,64a40,40,0,1,0,40,40A40,40,0,0,0,128,64Zm0,64a24,24,0,1,1,24-24A24,24,0,0,1,128,128Zm0-112a88.1,88.1,0,0,0-88,88c0,31.4,14.51,64.68,42,96.25a254.19,254.19,0,0,0,41.45,38.3,8,8,0,0,0,9.18,0A254.19,254.19,0,0,0,174,200.25c27.45-31.57,42-64.85,42-96.25A88.1,88.1,0,0,0,128,16Zm0,206c-16.53-13-72-60.75-72-118a72,72,0,0,1,144,0C200,161.23,144.53,209,128,222Z" />
+                            </svg>
+                        </span>
+                        Partout au Maroc
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="text-gold-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor"
+                                viewBox="0 0 256 256">
+                                <path
+                                    d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM98.71,128,40,181.81V74.19Zm11.84,10.85,12,11.05a8,8,0,0,0,10.82,0l12-11.05,58,53.15H52.57ZM157.29,128,216,74.18V181.82Z" />
+                            </svg>
+                        </span>
+                        contact@nl9awhal.ma
+                    </li>
+                </ul>
+            </div>
+            <div class="space-y-3">
+                <h3 class="font-display text-lg font-semibold text-white">Partagez votre expérience</h3>
+                <form class="space-y-2">
+                    <textarea rows="4" placeholder="Exprimez votre expérience sur la plateforme…"
+                        class="w-full resize-none rounded-2xl border border-white/15 bg-white/5 p-4 text-sm text-white placeholder:text-white/40 focus:border-gold-400 focus:outline-none"></textarea>
+                    <button type="submit"
+                        class="w-full rounded-full bg-gold-400 px-5 py-2.5 text-sm font-semibold text-wine-900 transition hover:bg-gold-300">Envoyer</button>
+                </form>
+            </div>
+        </div>
+        <div class="relative border-t border-white/10 px-6 py-6 text-center text-sm">
+            <p>@Copyright NL9AWHAL · Tous droits réservés</p>
+            <p class="mt-1">Développé par <span class="font-semibold text-gold-300">Siham ZIRARI</span></p>
+        </div>
+    </footer>
 
 </body>
+
 </html>
